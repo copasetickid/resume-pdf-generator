@@ -31,3 +31,8 @@ export interface ApiResponse<T> {
     error?: string;
 }
 
+export interface ScrapingConfig {
+    headless: boolean;
+    timeout: number;
+    userAgent: string;
+}
