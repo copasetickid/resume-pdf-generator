@@ -10,7 +10,7 @@ class LinkedInScraper {
     constructor(config?: Partial<ScrapingConfig>) {
         this.config = {
             headless: false, // Set to false for debugging
-            timeout: 720000, // 8 minute timeout for full process
+            timeout: 60000,
             userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
             ...config
         };
