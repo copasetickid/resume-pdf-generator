@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import axios from 'axios';
 import { ProfileData} from "@/lib/types";
+import PdfGenerator from '@/components/PdfGenerator';
 
 export default function Home() {
   const [linkedinUrl, setLinkedinUrl] = useState("");
@@ -138,7 +139,12 @@ export default function Home() {
                         </div>
                     )}
                   </div>
+
+                  <PdfGenerator profileData={profileData} />
                 </div>
+
+
+
             )}
 
 
